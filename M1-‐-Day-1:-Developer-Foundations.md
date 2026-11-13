@@ -1,19 +1,21 @@
-### **1. Expected Output / Proof**
+### **1. Expected Output**
 
 - Visual Studio Code is installed and working properly
-<img width="1850" height="850" alt="image" src="https://github.com/user-attachments/assets/745080a9-aa38-4769-a55d-7e2bc41dc9c4" />
-
 - Git is installed and working
-<img width="746" height="252" alt="image" src="https://github.com/user-attachments/assets/682f9cbc-496f-4088-bf25-1ec04ee099bd" />
-
 
 ### **2. Completed Activities**
 
--
+- VS Code is installed in my device
+- Git is installed in my device
+- Terminal is working properly
 
 ### **3. Screenshots and Recordings**
+- Visual Studio Code
 
--
+<img width="850" height="500" alt="image" src="https://github.com/user-attachments/assets/745080a9-aa38-4769-a55d-7e2bc41dc9c4" />
+
+- Git Version
+<img width="763" height="201" alt="image" src="https://github.com/user-attachments/assets/e9c7e739-e549-4608-a0e3-10ce3969c201" />
 
 ### **4. Project Links**
 
