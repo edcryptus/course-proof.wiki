@@ -1,13 +1,11 @@
 ### **1. Expected Output**
 
-- 
-- 
+- Familiarize with the commands: pwd, ls, mkdir, cd, touch, cp, mv, rm -R, ls -R.
 
 ### **2. Completed Activities**
 
-- 
-- 
-- 
+- Successfully run all pwd, ls, mkdir, cd, touch, cp, mv, rm -R, ls -R commads.
+
 ### **3. Screenshots and Recordings**
 - Run 'pwd' command
 
