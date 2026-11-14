@@ -65,6 +65,6 @@
 
 ### **6. Problems Encountered**
 
--
+- Touch command is not working on Windows PowerShell because it is a Linux Command
 
 # **Submission Status: In Progress**
