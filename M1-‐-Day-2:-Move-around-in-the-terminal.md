@@ -1,10 +1,12 @@
 ### **1. Expected Output**
 
-- Create a folder named, course/practice/ with subfolders and files that are created, copied, moved and deleted using only the terminal. Familiarize with the commands: pwd, ls, mkdir, cd, touch, cp, mv, rm -R, ls -R.
+- Create a folder named, course/practice/ with subfolders and files that are created, copied, moved and deleted using only the terminal.
+- Familiarize with the commands: pwd, ls, mkdir, cd, touch, cp, mv, rm -R, ls -R.
 
 ### **2. Completed Activities**
 
-- Successfully created the course/practice/ folders and files using only the terminals, run all pwd, ls, mkdir, cd, touch, cp, mv, rm -R, ls -R commands.
+- Successfully created the course/practice/ folders and files using only the terminals. 
+- Run all pwd, ls, mkdir, cd, touch, cp, mv, rm -R, ls -R commands.
 
 ### **3. Screenshots and Recordings**
 - Run 'pwd' command
