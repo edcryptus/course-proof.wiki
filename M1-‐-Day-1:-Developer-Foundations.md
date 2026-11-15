@@ -2,6 +2,7 @@
 
 - Visual Studio Code is installed and working properly
 - Git is installed and working
+- Enable 2FA
 
 ### **2. Completed Activities**
 
