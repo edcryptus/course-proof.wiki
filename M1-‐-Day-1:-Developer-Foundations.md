@@ -2,7 +2,7 @@
 
 - Visual Studio Code is installed and working properly
 - Git is installed and working
-- Enable 2FA
+- Enable 2FA on my GitHub account
 
 ### **2. Completed Activities**
 
