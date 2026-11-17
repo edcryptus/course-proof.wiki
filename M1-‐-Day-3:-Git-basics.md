@@ -5,7 +5,7 @@
  
 ### **2. Completed Activities**
 
-- Familiarize myself to basic Git commands
+- Familiarized myself to basic Git commands
 - Created my-first-repo folder and learned about git status, git diff, git add, git commit, git log --oneline, git restore
 
 ### **3. Screenshots and Recordings**
